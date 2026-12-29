@@ -73,7 +73,11 @@ SplitWiseLite/
 5. Settlement Summary    -> Bob pays Alice Rs.2000
                              Charlie pays Alice Rs.2000
 ```
-<img width="603" height="928" alt="image" src="https://github.com/user-attachments/assets/7541e72a-2d0e-42e9-bab5-7711437311a8" />
+<img width="603" height="928" alt="image" src="https://github.com/user-attachments/assets/7541e72a-2d0e-42e9-bab5-7711437311a8" /> <img width="608" height="912" alt="image" src="https://github.com/user-attachments/assets/e7635ca5-4bf4-40e3-bc0b-23986ec6da0d" /> <img width="943" height="935" alt="image" src="https://github.com/user-attachments/assets/e6493d35-d18d-438d-86bb-a06fdd78a299" /> <img width="656" height="1015" alt="image" src="https://github.com/user-attachments/assets/c254f16f-9e9e-4580-957a-2d0e38854586" /> <img width="782" height="1047" alt="image" src="https://github.com/user-attachments/assets/ee3ebae8-6961-4336-b564-6771b3c5ed0d" />
+
+
+
+
 
 ## Possible Extensions (for viva / future work)
 
