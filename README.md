@@ -79,7 +79,7 @@ SplitWiseLite/
 
 
 
-## Possible Extensions (for viva / future work)
+## Possible Extensions 
 
 - Persist groups/expenses to a file (`File Handling`) so data survives restarts.
 - Add a `PercentageSplit` strategy (another `SplitStrategy` implementation).
